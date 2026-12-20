@@ -1,6 +1,6 @@
 # Twenty ways to ask a better question
 
-[Project home](https://github.com/openwhat007/four-questions) · [简体中文](methods.zh-CN.md)
+[Project home](https://github.com/openwhat007/12q) · [简体中文](methods.zh-CN.md)
 
 The four groups are starting points. Any method can serve any level. For example, M11 can clarify “success” in L1 or test a personal belief in L3. Bring in domain knowledge when it sharpens the question, such as value metrics in pricing or cohort windows in retention. The examples are hypothetical. A method suggests what to investigate. Evidence must come from the case.
 

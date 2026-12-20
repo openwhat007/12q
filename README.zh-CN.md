@@ -1,19 +1,19 @@
-# 四层追问 · Four Questions
+# 12Q · 十二问
 
-[English](README.md) · **简体中文** · [安装](#install) · [方法库](references/methods.zh-CN.md) · [案例](examples/zh-CN.md) · [测试](tests/README.md) · [v2.0.0](https://github.com/openwhat007/four-questions/releases/tag/v2.0.0)
+[English](README.md) · **简体中文** · [安装](#install) · [方法库](references/methods.zh-CN.md) · [案例](examples/zh-CN.md) · [测试](tests/README.md) · [v2.1.0](https://github.com/openwhat007/12q/releases/tag/v2.1.0)
 
-**同一个难题，先找出最能改变下一步的那一问。**
+**一个难题 → 12 个候选问题 → 4 个精选问题 → 1 个最值得先问的问题。**
 
-![四层追问，讲给我听、帮我做完、陪我练习、留下方法](assets/four-questions.svg)
+![12Q 十二问，讲给我听、帮我做完、陪我练习、留下方法](assets/12q.svg)
 
 你准备给一款企业 AI 研究工具定价。销售建议按席位收费。你正想问 AI「每个席位收多少钱」，这时有个更值得先想的问题。
 
 > 如果客户以前需要 10 个人完成的工作，现在 2 个人就能做完，你还会用席位数衡量产品价值吗？
 
-**四层追问**是一个中英双语 Claude Code 技能。它把通用思维方法与当前领域的知识结合，用四个角度帮你发现被遗漏的选择。先看一轮，再决定哪一问值得深入。
+**12Q（十二问）** 是一个中英双语 Claude Code 技能。它把通用思维方法与领域知识结合，从十二个角度探索难题。你可以先看四个精选问题，也可以展开十二问，自己挑选。
 
 ```text
-/four-questions 我们做了一个企业 AI 研究工具。销售建议按席位收费，合适吗？
+/12q 我们做了一个企业 AI 研究工具。销售建议按席位收费，合适吗？
 ```
 
 | 角度 | 这次可以怎么问 | 方法组合 |
@@ -35,19 +35,30 @@
 **个人使用**，所有项目可用
 
 ```sh
-git clone https://github.com/openwhat007/four-questions.git ~/.claude/skills/four-questions
+git clone https://github.com/openwhat007/12q.git ~/.claude/skills/12q
 ```
 
 **仅当前项目**，在项目根目录运行
 
 ```sh
-git clone https://github.com/openwhat007/four-questions.git .claude/skills/four-questions
+git clone https://github.com/openwhat007/12q.git .claude/skills/12q
 ```
 
-在项目里新开 Claude Code 会话，输入 `/four-questions` 并附上具体问题。也可以只用自然语言继续追问。[Claude Code 技能目录说明](https://code.claude.com/docs/en/skills)
+在项目里新开 Claude Code 会话，输入 `/12q` 并附上具体问题。也可以只用自然语言继续追问。[Claude Code 技能目录说明](https://code.claude.com/docs/en/skills)
 
-- **从旧版更新**。个人版运行 `git -C ~/.claude/skills/four-questions pull --ff-only`。项目版把路径换成 `.claude/skills/four-questions`。
-- **手动安装**。下载 [v2.0.0 技能包](https://github.com/openwhat007/four-questions/releases/download/v2.0.0/four-questions-v2.0.0.zip)，把解压后的 `four-questions` 目录放到所选的 `skills/` 下。v2 请同时保留 [SKILL.md](SKILL.md) 和 [references/](references/)，避免漏掉方法库。无需额外安装脚本或 Python 依赖。
+- **更新已有的 12q 目录**。个人版运行 `git -C ~/.claude/skills/12q pull --ff-only`。项目版把路径换成 `.claude/skills/12q`。
+- **手动安装**。下载 [v2.1.0 技能包](https://github.com/openwhat007/12q/releases/download/v2.1.0/12q-v2.1.0.zip)，把解压后的 `12q` 目录放到所选的 `skills/` 下。v2 请同时保留 [SKILL.md](SKILL.md) 和 [references/](references/)，避免漏掉方法库。无需额外安装脚本或 Python 依赖。
+
+### 从四层追问 v2.0 迁移
+
+原仓库已改名为 `openwhat007/12q`，新命令为 `/12q`。旧版通过 Git 安装的用户无需重复克隆。确认已处理本地修改、目标目录未被占用后，把原技能文件夹从 `four-questions` 改名为 `12q`，进入改名后的目录运行以下命令。
+
+```sh
+git remote set-url origin https://github.com/openwhat007/12q.git
+git pull --ff-only
+```
+
+手动安装的用户可先把旧目录移出技能目录，再解压新版。新开会话后使用 `/12q`，并更新已保存的快捷指令。需要旧命令时可使用 [v2.0.0 存档](https://github.com/openwhat007/12q/releases/tag/v2.0.0)。
 
 ## 为什么是四个层次？
 

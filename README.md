@@ -1,19 +1,19 @@
-# Four Questions · 四层追问
+# 12Q · Twelve Questions
 
-**English** · [简体中文](README.zh-CN.md) · [Install](#install) · [Method library](references/methods.md) · [Examples](examples/en.md) · [Tests](tests/README.md) · [v2.0.0](https://github.com/openwhat007/four-questions/releases/tag/v2.0.0)
+**English** · [简体中文](README.zh-CN.md) · [Install](#install) · [Method library](references/methods.md) · [Examples](examples/en.md) · [Tests](tests/README.md) · [v2.1.0](https://github.com/openwhat007/12q/releases/tag/v2.1.0)
 
-**One dilemma. Four questions. Start with the one that could change your next move.**
+**One dilemma → 12 candidates → 4 picks → 1 question to ask first.**
 
-![Four Questions — explain it, do it, coach me, make it reusable](assets/four-questions.svg)
+![12Q — explain it, do it, coach me, make it reusable](assets/12q.svg)
 
 You're about to ask AI how much to charge per seat for an enterprise research tool. First, consider this:
 
 > If two people could now do the work of ten, would seat count still be a good measure of value?
 
-**Four Questions** is a bilingual Claude Code skill. It combines general thinking methods with domain knowledge to surface choices you might have missed. Pick any question to continue.
+**12Q** is a bilingual Claude Code skill. It combines thinking methods with domain knowledge to explore twelve angles. Start with one of four shortlisted questions or ask to see all twelve.
 
 ```text
-/four-questions We're building an enterprise AI research tool. Sales wants per-seat pricing. Is that a good fit?
+/12q We're building an enterprise AI research tool. Sales wants per-seat pricing. Is that a good fit?
 ```
 
 | Lens | What to ask | Methods |
@@ -35,19 +35,30 @@ Choose one location and an empty destination. The skill follows your question's 
 **Personal** · available across projects
 
 ```sh
-git clone https://github.com/openwhat007/four-questions.git ~/.claude/skills/four-questions
+git clone https://github.com/openwhat007/12q.git ~/.claude/skills/12q
 ```
 
 **Project only** · from your project root
 
 ```sh
-git clone https://github.com/openwhat007/four-questions.git .claude/skills/four-questions
+git clone https://github.com/openwhat007/12q.git .claude/skills/12q
 ```
 
-Start a fresh Claude Code session in your project and type `/four-questions` followed by a dilemma. Follow up in plain language. [Claude Code skill locations](https://code.claude.com/docs/en/skills)
+Start a fresh Claude Code session in your project and type `/12q` followed by a dilemma. Follow up in plain language. [Claude Code skill locations](https://code.claude.com/docs/en/skills)
 
-- **Updating a clone?** Run `git -C ~/.claude/skills/four-questions pull --ff-only` for a personal install. For a project clone, use `.claude/skills/four-questions` instead.
-- **Manual install?** Download the [v2.0.0 skill bundle](https://github.com/openwhat007/four-questions/releases/download/v2.0.0/four-questions-v2.0.0.zip) and put the extracted `four-questions` directory under your chosen `skills/` directory. Keep [SKILL.md](SKILL.md) and [references/](references/) together for the v2 method library. No setup script or Python dependency is needed to use the skill.
+- **Updating a clone?** Run `git -C ~/.claude/skills/12q pull --ff-only` for a personal install. For a project clone, use `.claude/skills/12q` instead.
+- **Manual install?** Download the [v2.1.0 skill bundle](https://github.com/openwhat007/12q/releases/download/v2.1.0/12q-v2.1.0.zip) and put the extracted `12q` directory under your chosen `skills/` directory. Keep [SKILL.md](SKILL.md) and [references/](references/) together for the v2 method library. No setup script or Python dependency is needed to use the skill.
+
+### Moving from Four Questions v2.0
+
+The repository is now `openwhat007/12q`. The new command is `/12q`. If you already have the original Git clone, skip the new install above. Check for local edits and make sure the destination is unused. Rename the existing skill folder from `four-questions` to `12q`, then run these commands inside the renamed folder.
+
+```sh
+git remote set-url origin https://github.com/openwhat007/12q.git
+git pull --ff-only
+```
+
+For a manual install, move the old folder outside the skills directory before unpacking the new bundle. Start a fresh session and switch any saved prompts to `/12q`. The [v2.0.0 snapshot](https://github.com/openwhat007/12q/releases/tag/v2.0.0) remains available for the original command.
 
 ## Why these four levels?
 

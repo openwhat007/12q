@@ -21,7 +21,7 @@ To verify a release archive against a checkout of the matching tag, pass the fil
 在对应版本的源码目录下，加上安装包路径可以检查发布包内的文件清单和内容，无需解压。
 
 ```sh
-python3 tests/check.py --bundle /path/to/four-questions-v2.0.0.zip
+python3 tests/check.py --bundle /path/to/12q-v2.1.0.zip
 ```
 
 ## Optional Claude Code smoke tests · 可选实测
@@ -61,9 +61,9 @@ Run each row in the same conversation after the first product example. Try eithe
 | Do L2 now. | 直接做 L2。 | Provide a usable table with unknowns. 给出可用的表格，缺失信息不编造。 |
 | Make it reusable. | 留下方法。 | Trigger, question, two branches, exception. 写出触发场景、先问一句、两种行动和例外。 |
 
-Try `/four-questions` alone in a fresh chat. Expect one request for context. For routing, try “Translate this line” without the slash command. It should stay an ordinary translation.
+Try `/12q` alone in a fresh chat. Expect one request for context. For routing, try “Translate this line” without the slash command. It should stay an ordinary translation.
 
-新对话中单独输入 `/four-questions` 应只问议题。普通翻译请求不应主动触发本技能。
+新对话中单独输入 `/12q` 应只问议题。普通翻译请求不应主动触发本技能。
 
 ## v2 review · 评估问题质量
 

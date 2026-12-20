@@ -11,7 +11,7 @@ import xml.etree.ElementTree as ET
 from zipfile import ZipFile
 
 ROOT = Path(__file__).resolve().parents[1]
-NAME = "four-questions"
+NAME = "12q"
 PACKAGE = ("SKILL.md", "LICENSE", "references/methods.md", "references/methods.zh-CN.md")
 CASES = [
     ("zh", "four", "上周100人到店、20人购买，本周200人到店、30人购买。可以说促销成功了吗？"),
@@ -126,8 +126,8 @@ def check_docs():
         doc = read("README" + suffix + ".md")
         asset = f"assets/process{suffix}.svg"
         require(asset in doc and ET.parse(ROOT / asset).getroot().tag.endswith("}svg"), asset)
-        require("openwhat007/four-questions.git" in doc and "/four-questions " in doc, "usage")
-        require(f"four-questions-v{version[1]}.zip" in doc, "version mismatch")
+        require(f"openwhat007/{NAME}.git" in doc and f"/{NAME} " in doc, "usage")
+        require(f"{NAME}-v{version[1]}.zip" in doc, "version mismatch")
         methods = f"references/methods{suffix}.md"
         require(methods in doc and methods in skill, "method link missing")
         groups = re.split(r"^## L[1-4] ", read(methods), flags=re.M)[1:]
@@ -158,11 +158,15 @@ def offline():
     selections = []
     for language, source in [("zh", "zh-CN"), ("en", "en")]:
         examples = (ROOT / "examples" / (source + ".md")).read_text(encoding="utf-8")
+        commands = re.findall(r"^> /([a-z0-9-]+) ", examples, re.M)
+        require(commands and set(commands) == {NAME}, "example command mismatch")
         for mode in ("four", "one"):
             cases = re.findall(r"<!-- " + mode + r" -->\n(.*?)\n<!-- end -->", examples, re.S)
             require(cases, "no example for " + language + "/" + mode)
             for text in cases:
                 check_answer(text, language, mode)
+                hint = "展开十二问" if language == "zh" else "Show all twelve"
+                require((hint in text) == (mode == "four"), "incorrect expansion hint")
                 checked += 1
                 broken = text.replace("L3", "L2") if mode == "four" else text + " " + text
                 reject(check_answer, broken, language, mode)
@@ -228,7 +232,7 @@ def main():
         check_zip(args.bundle)
     if not args.live:
         return
-    with tempfile.TemporaryDirectory(prefix="four-questions-") as tmp:
+    with tempfile.TemporaryDirectory(prefix="12q-") as tmp:
         project = Path(tmp)
         target = project / ".claude" / "skills" / NAME
         for file in PACKAGE:

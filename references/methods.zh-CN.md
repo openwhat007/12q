@@ -1,6 +1,6 @@
 # 二十种追问方法
 
-[项目首页](https://github.com/openwhat007/four-questions/blob/main/README.zh-CN.md) · [English](methods.md)
+[项目首页](https://github.com/openwhat007/12q/blob/main/README.zh-CN.md) · [English](methods.md)
 
 四组方法提供选用起点，任何方法都可以跨层使用。例如，M11 可以在 L1 厘清“成功”的含义，也能在 L3 检验自己的判断。根据手头问题补充专业知识，如定价中的价值度量指标、留存分析中的同期群观察窗口。以下例子均为假设。方法提示我们该查什么，结论仍需具体证据。
 

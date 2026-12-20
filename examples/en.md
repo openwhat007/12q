@@ -1,4 +1,4 @@
-# Four Questions in practice
+# 12Q in practice
 
 [Home](../README.md) · [简体中文](zh-CN.md)
 
@@ -6,7 +6,7 @@ These fictional examples show how to change one condition, request a deliverable
 
 ## 1. Product planning · Twelve requests
 
-> /four-questions Three sales reps passed along 12 requests for bulk export. Should we add it to the next sprint?
+> /12q Three sales reps passed along 12 requests for bulk export. Should we add it to the next sprint?
 
 <!-- four -->
 **L1 Explain it** · Sales — What distinguishes a slow export from one that blocks a customer deadline? *First principles × customer jobs*
@@ -18,6 +18,8 @@ These fictional examples show how to change one condition, request a deliverable
 **L4 Make it reusable** · Team — What evidence should trigger an urgent roadmap review the next time similar requests pile up? *Transfer × roadmap review*
 
 **Start with L2**. If several customers face imminent deadlines without workarounds, assess the cost of interrupting the sprint. If one customer followed up repeatedly and has a workaround, help them export now. Keep unidentified accounts separate.
+
+Say ‘Show all twelve’ or pick a question to explore.
 <!-- end -->
 
 **Follow-up** — “Change one condition. What if only one customer is blocked?”
@@ -26,7 +28,7 @@ These fictional examples show how to change one condition, request a deliverable
 
 ## 2. Analytics · Should we run the promotion again?
 
-> /four-questions Last week 20 of 100 visitors bought something. During this week's promotion 30 of 200 did. Should we repeat it?
+> /12q Last week 20 of 100 visitors bought something. During this week's promotion 30 of 200 did. Should we repeat it?
 
 <!-- four -->
 **L1 Explain it** · Analyst — With ten more buyers but conversion down from 20% to 15%, which measure fits our goal? *Feynman technique × conversion rate*
@@ -38,6 +40,8 @@ These fictional examples show how to change one condition, request a deliverable
 **L4 Make it reusable** · Team — Which goal and comparison group should we record before our next promotion to guide the repeat decision? *Feedback loop × experimental design*
 
 **Start with L1**. For buyer growth, check the change against similar stores. For conversion, investigate the five-point drop by traffic source. These two totals alone cannot establish causality.
+
+Say ‘Show all twelve’ or pick a question to explore.
 <!-- end -->
 
 **Follow-up** — “Do L2 now.”
@@ -52,7 +56,7 @@ We still need an objective, a comparable period or store without the promotion, 
 
 ## 3. Writing · One question at a time
 
-> /four-questions My AI-assisted essays get more views but sound less like me. Just one question.
+> /12q My AI-assisted essays get more views but sound less like me. Just one question.
 
 <!-- one -->
 Which sentence in your latest widely read piece made you think, “I would never say that”?
@@ -75,7 +79,7 @@ Which sentence in your latest widely read piece made you think, “I would never
 <a id="pricing"></a>
 ## 4. Enterprise AI research software · Should we charge by the seat?
 
-> /four-questions We're pricing our AI research software for enterprise teams. Each operator needs a paid seat. Anyone can read reports for free. Should we charge by the seat alone?
+> /12q We're pricing our AI research software for enterprise teams. Each operator needs a paid seat. Anyone can read reports for free. Should we charge by the seat alone?
 
 ### Standard reply
 
@@ -91,6 +95,8 @@ One assumption needs testing. We don’t yet know how closely operator count tra
 **L4 Make it reusable** · Team — At renewal, what change in seat count versus reports the customer acted on should trigger a pricing review? *Feedback loop × renewal analysis*
 
 **Start with L3**. If lower seat revenue is acceptable, check whether two seats cover service costs. If it isn't, compare a seat-only quote with one including a base fee for the same work. The drop in operator count is hypothetical.
+
+Say ‘Show all twelve’ or pick a question to explore.
 <!-- end -->
 
 ### Follow-up — “Show all 12 candidates.”
