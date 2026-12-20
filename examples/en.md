@@ -1,6 +1,6 @@
 # 12Q in practice
 
-[Home](../README.md) · [简体中文](zh-CN.md)
+[Home](../README.en.md) · [简体中文](zh-CN.md)
 
 These fictional examples show how to change one condition, request a deliverable, and practice one question at a time. The final case takes a pricing decision from 12 candidates to four questions and one priority.
 

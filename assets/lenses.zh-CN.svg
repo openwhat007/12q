@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1160 324" width="1160" height="324" xml:lang="zh-CN" role="img" aria-labelledby="title desc">
+  <title id="title">一个问题，四种收获</title>
+  <desc id="desc">获取知识 · 我还不知道什么？ · 第一性原理 · 5 Whys · 发现知识盲区 完成任务 · 我现在可以做什么？ · 目标倒推 · 最小可行实验 · 找到行动路径 提升认知 · 我的判断可能错在哪里？ · 苏格拉底式提问 · 证伪 · 发现思维盲区 构建系统 · 如何让下一次做得更好？ · 反馈循环 · 防错设计 · 积累可复用的经验</desc>
+  <rect width="1160" height="324" fill="#faf8f1"/>
+  <defs>
+    <pattern id="h" width="6" height="6" patternUnits="userSpaceOnUse"><path d="M-1 1L1 -1M0 6L6 0M5 7L7 5" stroke="#29231d" stroke-width="1.1"/></pattern>
+    <g id="layer" stroke="#29231d" stroke-width="1.7">
+      <path d="M-134 0L0 49L134 0V10L0 59L-134 10Z" fill="#fffdf7"/>
+      <path d="M0 49L134 0V10L0 59Z" fill="url(#h)"/>
+      <path d="M-134 0L0 -49L134 0L0 49Z"/>
+    </g>
+  </defs>
+  <g transform="translate(136 235) scale(.77)" fill="#faf8f1">
+    <use xlink:href="#layer"/>
+    <path d="M-35 -8l49 18M-47 -4l49 18M-23 -12l49 18M-11 -16l49 18" stroke="#b43523" stroke-width="3"/>
+    <use xlink:href="#layer" y="-63"/>
+    <path d="M-31 -64l22 9 42 -18" fill="none" stroke="#b43523" stroke-width="5"/>
+    <use xlink:href="#layer" y="-126"/>
+    <g fill="none" stroke="#b43523" stroke-width="2.4">
+      <ellipse cy="-126" rx="43" ry="16"/><ellipse cy="-126" rx="28" ry="10"/><ellipse cy="-126" rx="12" ry="4"/>
+    </g>
+    <use xlink:href="#layer" y="-189" fill="#b43523"/>
+    <g transform="translate(0 -189) scale(1 .38)" fill="none" stroke="#fffdf7" stroke-width="3">
+      <ellipse rx="61" ry="22"/><ellipse rx="61" ry="22" transform="rotate(30)"/><ellipse rx="61" ry="22" transform="rotate(60)"/>
+      <ellipse rx="61" ry="22" transform="rotate(90)"/><ellipse rx="61" ry="22" transform="rotate(120)"/><ellipse rx="61" ry="22" transform="rotate(150)"/>
+    </g>
+  </g>
+  <text x="274" y="54" font-family="Georgia, 'Songti SC', SimSun, 'Noto Serif CJK SC', serif" font-size="31" font-weight="400" font-style="italic" text-anchor="start" fill="#aa321f">L1</text>
+  <text x="329" y="53" font-family="Georgia, 'Songti SC', SimSun, 'Noto Serif CJK SC', serif" font-size="27" font-weight="700" font-style="normal" text-anchor="start" fill="#24211e">获取知识</text>
+  <text x="491" y="53" font-family="Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="26" font-weight="500" font-style="normal" text-anchor="start" fill="#24211e">我还不知道什么？</text>
+  <text x="1124" y="53" font-family="Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="22" font-weight="400" font-style="normal" text-anchor="end" fill="#574e44">第一性原理 · 5 Whys</text>
+  <path d="M274 82h850" fill="none" stroke="#c6bdaf" stroke-width="1.3"/>
+  <text x="274" y="127" font-family="Georgia, 'Songti SC', SimSun, 'Noto Serif CJK SC', serif" font-size="31" font-weight="400" font-style="italic" text-anchor="start" fill="#aa321f">L2</text>
+  <text x="329" y="126" font-family="Georgia, 'Songti SC', SimSun, 'Noto Serif CJK SC', serif" font-size="27" font-weight="700" font-style="normal" text-anchor="start" fill="#24211e">完成任务</text>
+  <text x="491" y="126" font-family="Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="26" font-weight="500" font-style="normal" text-anchor="start" fill="#24211e">我现在可以做什么？</text>
+  <text x="1124" y="126" font-family="Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="22" font-weight="400" font-style="normal" text-anchor="end" fill="#574e44">目标倒推 · 最小可行实验</text>
+  <path d="M274 155h850" fill="none" stroke="#c6bdaf" stroke-width="1.3"/>
+  <text x="274" y="200" font-family="Georgia, 'Songti SC', SimSun, 'Noto Serif CJK SC', serif" font-size="31" font-weight="400" font-style="italic" text-anchor="start" fill="#aa321f">L3</text>
+  <text x="329" y="199" font-family="Georgia, 'Songti SC', SimSun, 'Noto Serif CJK SC', serif" font-size="27" font-weight="700" font-style="normal" text-anchor="start" fill="#24211e">提升认知</text>
+  <text x="491" y="199" font-family="Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="26" font-weight="500" font-style="normal" text-anchor="start" fill="#24211e">我的判断可能错在哪里？</text>
+  <text x="1124" y="199" font-family="Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="22" font-weight="400" font-style="normal" text-anchor="end" fill="#574e44">苏格拉底式提问 · 证伪</text>
+  <path d="M274 228h850" fill="none" stroke="#c6bdaf" stroke-width="1.3"/>
+  <text x="274" y="273" font-family="Georgia, 'Songti SC', SimSun, 'Noto Serif CJK SC', serif" font-size="31" font-weight="400" font-style="italic" text-anchor="start" fill="#aa321f">L4</text>
+  <text x="329" y="272" font-family="Georgia, 'Songti SC', SimSun, 'Noto Serif CJK SC', serif" font-size="27" font-weight="700" font-style="normal" text-anchor="start" fill="#24211e">构建系统</text>
+  <text x="491" y="272" font-family="Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="26" font-weight="500" font-style="normal" text-anchor="start" fill="#24211e">如何让下一次做得更好？</text>
+  <text x="1124" y="272" font-family="Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="22" font-weight="400" font-style="normal" text-anchor="end" fill="#574e44">反馈循环 · 防错设计</text>
+</svg>

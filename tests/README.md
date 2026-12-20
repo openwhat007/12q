@@ -1,6 +1,6 @@
 # Testing · 测试
 
-[English README](../README.md) · [中文说明](../README.zh-CN.md)
+[English README](../README.en.md) · [中文说明](../README.md)
 
 ## Offline · 离线检查
 

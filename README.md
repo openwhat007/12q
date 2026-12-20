@@ -1,121 +1,136 @@
-# 12Q · Twelve Questions
+# 12Q · 十二问
 
-**English** · [简体中文](README.zh-CN.md) · [Install](#install) · [Method library](references/methods.md) · [Examples](examples/en.md) · [Tests](tests/README.md) · [v2.1.0](https://github.com/openwhat007/12q/releases/tag/v2.1.0)
+**简体中文** · [English](README.en.md) · [安装](#install) · [20 种思维方法](references/methods.zh-CN.md) · [案例](examples/zh-CN.md) · [测试](tests/README.md)
 
-**One dilemma → 12 candidates → 4 picks → 1 question to ask first.**
+**四层追问解决的核心痛点，是人往往只能在自己已有的认知范围内向 AI 提问。**
 
-![12Q — explain it, do it, coach me, make it reusable](assets/12q.svg)
+我们知道自己遇到了什么困难，却未必知道这个问题还可以从哪些角度思考，更不知道自己遗漏了哪些值得探索的问题。即使 AI 拥有强大的能力，它所创造的价值也容易受限于提问者最初的视角。
 
-You're about to ask AI how much to charge per seat for an enterprise research tool. First, consider this:
+为什么选四层？面对同一个难题，我们既可以**理解问题、解决问题**，也可以**提升解决问题的人、改进解决问题的系统**。
 
-> If two people could now do the work of ten, would seat count still be a good measure of value?
+<picture>
+  <source media="(max-width: 640px)" srcset="assets/lenses-mobile.zh-CN.svg">
+  <img src="assets/lenses.zh-CN.svg" width="100%" alt="L1 获取知识，我还不知道什么？L2 完成任务，我现在可以做什么？L3 提升认知，我的判断可能错在哪里？L4 构建系统，如何让下一次做得更好？">
+</picture>
 
-**12Q** is a bilingual Claude Code skill. It combines thinking methods with domain knowledge to explore twelve angles. Start with one of four shortlisted questions or ask to see all twelve.
+**四个层次决定问什么，思维方法决定怎么问。** 苏格拉底式提问能挑战已有判断，第一性原理帮你回到基本事实，5 Whys 帮你追查根因。它们都可以单独使用，也可以跨层组合。
+
+**12Q（十二问）** 是一个中英双语 Claude Code 技能。它结合 [20 种通用思维方法](references/methods.zh-CN.md)和具体领域的专业知识，帮你发现还没想到的问题。四层追问同时关注眼前的问题和未来的能力，让你有机会从一次对话中获得**知识、成果、成长和积累**。
+
+**1 个难题 → 12 个候选问题 → 4 个精选问题 → 1 个最值得先问的问题**
+
+## 定价案例 · 从「每个席位收多少钱」到「该不该按席位收费」
+
+销售建议给一款企业 AI 研究工具按席位收费。如果直接问「每个席位收多少钱」，就已经默认了席位数能衡量产品价值。换个条件试试。
+
+> 如果客户以前需要 10 个人完成的工作，现在 2 个人就能做完，你还会用席位数衡量产品价值吗？
+
+可以把原始难题直接交给 12Q。
 
 ```text
-/12q We're building an enterprise AI research tool. Sales wants per-seat pricing. Is that a good fit?
+/12q 我们做了一个企业 AI 研究工具。销售建议按席位收费，合适吗？
 ```
 
-| Lens | What to ask | Methods |
+| 角度 | 这次可以怎么问 | 方法组合 |
 | --- | --- | --- |
-| **L1 Explain it** | Customer — Would you pay more for another login or another usable research report? | First principles × value metrics |
-| **L2 Do it** | AI — Can you draft two quotes that vary only the billing unit and compare annual costs at the same workload? | Minimum viable experiment × quote testing |
-| **L3 Coach me** | Me — If the same work took two people instead of ten, would I still charge per seat? | Counterfactual × seat pricing |
-| **L4 Make it reusable** | Team — What signal would tell us that customer value and paid seats are drifting apart, triggering a pricing review? | Feedback loop × pricing review |
+| **L1 讲给我听** | 问客户，增加一个登录账号和多完成一份可用的研究报告，哪件事更值得付费？ | 第一性原理 × 价值度量 |
+| **L2 帮我做完** | 请 AI 设计两份只改变计费单位的报价，能让客户在相同工作量下比较年度总价吗？ | 最小可行实验 × 报价测试 |
+| **L3 陪我练习** | 问自己，假设工作量不变，团队从 10 人缩到 2 人，我还愿意按席位收费吗？ | 反事实思维 × 按席位定价 |
+| **L4 留下方法** | 问团队，以后出现什么信号，说明客户得到的价值和付费席位数开始脱节，应该重审定价？ | 反馈循环 × 定价复盘 |
 
-**Start with L3.** If customers value collaboration and permissions, test the value of another seat. If they value research output, compare usage and seat quotes for the same workload. Each choice calls for different evidence.
+**先问 L3。** 如果客户看重多人协作和权限管理，先验证增加席位能带来多少价值。如果客户更看重研究产出，先拿同一工作量比较按量和按席位报价。两条路径需要的证据不同。
 
-Try **“Show all twelve”** or **“Explore L1 and L3 together.”** [See how to pick four out of twelve when readers get free access →](examples/en.md#pricing)
+继续说 **“展开十二问”**，也可以说 **“先讨论 L1 和 L3”**。[看加入免费只读条件后，如何从 12 问选出 4 问 →](examples/zh-CN.md#pricing)
+
+## 四层追问分别解决什么困难？
+
+| 层次 | 先问自己 | 解决的困难 | 怎么知道这次追问有用 |
+| --- | --- | --- | --- |
+| **L1 获取知识** | 我还不知道什么？ | 知识盲区 | 能用自己的例子区分两个容易混淆的概念 |
+| **L2 完成任务** | 我现在可以做什么？ | 行动障碍 | 拿到可以试用的成果，也知道怎么验收 |
+| **L3 提升认知** | 我的判断可能错在哪里？ | 思维盲区 | 条件改变时，能解释自己为什么改判或坚持 |
+| **L4 构建系统** | 如何让下一次做得更好？ | 经验无法积累 | 知道什么信号出现时，该检查什么或采取什么行动 |
+
+四层可以独立使用。比如排期取决于 12 条反馈究竟来自几家客户，就先做 L2 的去重。如果卡在“我是不是把请求次数当成了需求强度”，就先做 L3 的判断练习。
 
 <a id="install"></a>
-## Install or update
+## 安装与更新
 
-Choose one location and an empty destination. The skill follows your question's language unless you request another.
+在终端里任选一种位置，目标目录应为空。技能按提问语言回答，也可以直接指定语言。
 
-**Personal** · available across projects
+**个人使用**，所有项目可用
 
 ```sh
 git clone https://github.com/openwhat007/12q.git ~/.claude/skills/12q
 ```
 
-**Project only** · from your project root
+**仅当前项目**，在项目根目录运行
 
 ```sh
 git clone https://github.com/openwhat007/12q.git .claude/skills/12q
 ```
 
-Start a fresh Claude Code session in your project and type `/12q` followed by a dilemma. Follow up in plain language. [Claude Code skill locations](https://code.claude.com/docs/en/skills)
+在项目里新开 Claude Code 会话，输入 `/12q` 并附上具体问题。也可以只用自然语言继续追问。[Claude Code 技能目录说明](https://code.claude.com/docs/en/skills)
 
-- **Updating a clone?** Run `git -C ~/.claude/skills/12q pull --ff-only` for a personal install. For a project clone, use `.claude/skills/12q` instead.
-- **Manual install?** Download the [v2.1.0 skill bundle](https://github.com/openwhat007/12q/releases/download/v2.1.0/12q-v2.1.0.zip) and put the extracted `12q` directory under your chosen `skills/` directory. Keep [SKILL.md](SKILL.md) and [references/](references/) together for the v2 method library. No setup script or Python dependency is needed to use the skill.
+- **更新已有的 12q 目录**。个人版运行 `git -C ~/.claude/skills/12q pull --ff-only`。项目版把路径换成 `.claude/skills/12q`。
+- **手动安装**。下载 [v2.1.0 技能包](https://github.com/openwhat007/12q/releases/download/v2.1.0/12q-v2.1.0.zip)，把解压后的 `12q` 目录放到所选的 `skills/` 下。v2 请同时保留 [SKILL.md](SKILL.md) 和 [references/](references/)，避免漏掉方法库。无需额外安装脚本或 Python 依赖。
 
-### Moving from Four Questions v2.0
+### 从四层追问 v2.0 迁移
 
-The repository is now `openwhat007/12q`. The new command is `/12q`. If you already have the original Git clone, skip the new install above. Check for local edits and make sure the destination is unused. Rename the existing skill folder from `four-questions` to `12q`, then run these commands inside the renamed folder.
+原仓库已改名为 `openwhat007/12q`，新命令为 `/12q`。旧版通过 Git 安装的用户无需重复克隆。确认已处理本地修改、目标目录未被占用后，把原技能文件夹从 `four-questions` 改名为 `12q`，进入改名后的目录运行以下命令。
 
 ```sh
 git remote set-url origin https://github.com/openwhat007/12q.git
 git pull --ff-only
 ```
 
-For a manual install, move the old folder outside the skills directory before unpacking the new bundle. Start a fresh session and switch any saved prompts to `/12q`. The [v2.0.0 snapshot](https://github.com/openwhat007/12q/releases/tag/v2.0.0) remains available for the original command.
+手动安装的用户可先把旧目录移出技能目录，再解压新版。新开会话后使用 `/12q`，并更新已保存的快捷指令。需要旧命令时可使用 [v2.0.0 存档](https://github.com/openwhat007/12q/releases/tag/v2.0.0)。
 
-## Why these four levels?
+## v2 架构 · 双重发散，双重收敛
 
-| Level | Purpose | What changes after a good answer |
+第一次挑选**思考方法**，第二次挑选**值得回答的问题**。
+
+![领域知识与 20 种方法汇合，每层生成 3 问，查漏去重后保留四问，从中推荐一问](assets/process.zh-CN.svg)
+
+1. **发散找方法**。从用户的目标、事实、假设和约束出发，在 [20 种通用方法](references/methods.zh-CN.md)之外，由模型按领域和问题阶段临时补充原理、理论、分析框架、方法论、实践原则或验证方法。
+2. **收敛选组合**。按问题选工具，不把方法锁在某一层。比如“反事实思维”负责改一个条件，“价值度量”决定改哪个变量。若一个方法已足够，就只用一个。
+3. **发散出问题**。标准模式下，四层各选三个不同切口。再问一句「假设这些问题都有答案，什么遗漏仍可能让决策失败？」确有缺口时补 1–3 问。例如按量收费可能贴合价值，却无法通过客户的固定预算审批。
+4. **收敛选重点**。去掉重复、缺少情境、无法验证的问题。每层选一问，并从这四问中推荐一句，解释两种可能的答案如何改变行动。你可以选不同的一问，也可以一起讨论几问。
+
+排序时优先看决策影响（25%）、洞察和情境相关性（各 20%）、专业深度（15%）、可验证性和行动价值（各 10%）。这些权重是便于调整的设计取舍，实际筛选依靠模型判断。默认不输出分数。
+
+### 20 个起点，按需跨层使用
+
+| 优先场景 | 通用方法 | 可临时组合的专业知识示例 |
 | --- | --- | --- |
-| L1 Understand | Learn something | You can distinguish two explanations using an example from the case. |
-| L2 Deliver | Get a result | You have something to try and a way to check it. |
-| L3 Grow | Practice judgment | You can explain why a changed condition would or wouldn't change your decision. |
-| L4 Build a system | Improve next time | You know what signal should trigger a check or an action. |
+| 理解 | 第一性原理、5 Whys、费曼学习法、类比、MECE | 学习迁移、转化率口径 |
+| 行动 | 目标倒推、二八法则、约束理论、最小可行实验、逆向思考 | 报价测试、用户访谈 |
+| 判断 | 苏格拉底式提问、证伪、反事实、钢人论证、二阶思维 | 客户分群、使用量定价 |
+| 复用 | 系统思维、反馈循环、杠杆、抽象迁移、防错设计 | 质量抽查、回归测试 |
 
-Any level can lead. If scheduling depends on how many customers sent 12 requests, start with L2 and group the requests by account. If you're unsure whether frequency measures urgency, try L3 and test that judgment.
+专业知识帮助选择有用的变量，事实仍须用真实材料核对。比如 12 条反馈未必代表 12 位客户，买家增加 10 人也不能证明促销带来 10 笔新订单。
 
-## How v2 works · Explore and narrow twice
+## 想聊多深，由你决定
 
-The first pass chooses **how to think about the problem**. The second chooses **what to ask**.
-
-![20 general methods and domain knowledge feed three questions per level. Check gaps, keep four, prioritize one.](assets/process.svg)
-
-1. **Gather methods.** Identify the goal, facts, assumptions and constraints. Alongside [20 general methods](references/methods.md), the model brings in relevant mechanisms, theories, frameworks, practical rules or validation techniques for this domain and stage.
-2. **Choose combinations.** Methods travel across levels. A counterfactual changes one condition. A value metric tells you which variable matters. Use one method when that suffices.
-3. **Draft questions.** Standard mode explores three different angles per level. Then check what could still derail the decision if all twelve were answered. Add 1–3 candidates only for material gaps. For instance, usage fees might track value yet fail a fixed procurement budget.
-4. **Select priorities.** Remove duplicates, generic prompts and untestable questions. Keep one per level. Recommend one **of those four** and show how two plausible answers lead to different actions. You can pick another or explore several together.
-
-Selection favors decision impact (25%), insight and context fit (20% each), domain depth (15%), verifiability and actionability (10% each). These are adjustable priorities for model judgment. The skill doesn't report numerical scores.
-
-### Twenty starting points, usable across levels
-
-| Starting lens | General methods | Examples of domain knowledge |
-| --- | --- | --- |
-| Understanding | First principles, 5 Whys, Feynman technique, analogy, MECE | Learning transfer, conversion denominators |
-| Action | Backward planning, Pareto, theory of constraints, minimum viable experiment, inversion | Quote testing, customer interviews |
-| Judgment | Socratic questioning, falsification, counterfactuals, steelmanning, second-order thinking | Customer segments, usage pricing |
-| Reuse | Systems thinking, feedback loops, leverage, abstraction and transfer, mistake-proofing | Quality sampling, regression tests |
-
-Domain knowledge helps choose what to investigate. Check facts against evidence. Twelve tickets might come from one account. Ten more buyers cannot establish ten incremental orders caused by a promotion.
-
-## Choose how far to go
-
-| Say | What you get |
+| 你可以说 | 你会看到 |
 | --- | --- |
-| “Quick pass” | Four questions selected from 4–8 candidates |
-| Just describe the dilemma | Standard mode targets 12 candidates, shows four and recommends one |
-| “Show all twelve” | Three per level, labeled L1a–L4c. Try “Explore L1b and L3a together.” |
-| “Deep mode” | 5–8 questions across all four levels, selected from 16–20 |
-| “Brainstorm” | 12–20 options to explore with a group |
-| “Just one question. Coach me.” | One question at a time, with room to answer before advice |
+| “快速看一下” | 从 4–8 个候选里选四问，适合临时决策 |
+| 直接给出难题 | 标准模式按 12 个候选设计，展示四问，推荐其中一问 |
+| “展开十二问” | 每层三问，编号 L1a 至 L4c。可点选 “L1b 和 L3a 一起谈” |
+| “深度模式” | 从 16–20 个候选中选出 5–8 问，覆盖四层 |
+| “发散一下” | 列出 12–20 问供挑选，适合团队讨论 |
+| “只问一句，陪我想” | 一次问一个问题，等你回答，不提前给解法 |
 
-Continue with “Why this question?”, “Switch lenses”, “Change one condition”, “What am I missing?”, “Do L2 now” or “Make it reusable”. No extra commands to memorize. Unseen alternatives may be reconstructed from the current conversation. Expand and save the list if you need a fixed record.
+回答后还可以说“为什么这样问”“换个视角”“只改一个条件”“我漏了什么”“直接做 L2”或“留下方法”。这些都是对话里的自然语言，不用背子命令。未展示的备选问题可以根据当前对话重新拟定。要保留固定版本，先展开并保存当次清单。
 
-## Examples and tests
+## 案例与测试
 
-[Four walkthroughs](examples/en.md) cover sprint planning, promotion analysis, writing and enterprise pricing. The [test guide](tests/README.md) separates offline checks, optional live model calls and human review.
+[四个双语案例的中文版](examples/zh-CN.md)覆盖产品排期、促销复盘、写作陪练与企业定价。[测试指南](tests/README.md)区分离线检查、可选模型实测和人工质量验收。
 
 ```sh
 python3 tests/check.py
 ```
 
-Contributions are welcome. Include an anonymized prompt, the question that missed the mark and what evidence would have changed the decision.
+欢迎提交脱敏案例。请告诉我们原始问题、哪一句追问没能帮上忙，以及什么答案会改变你的选择。
 
-[简体中文](README.zh-CN.md) · [Method library](references/methods.md) · [MIT license](LICENSE)
+[English](README.en.md) · [方法库](references/methods.zh-CN.md) · [MIT 许可](LICENSE)

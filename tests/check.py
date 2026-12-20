@@ -109,7 +109,7 @@ def check_docs():
     version = re.search(r'^  version: "(\d+\.\d+\.\d+)"$', front[1], re.M)
     require(version, "missing version")
     require(not re.search(r"(?m)^!\x60", skill), "unexpected shell injection directive")
-    docs = ["README.md", "README.zh-CN.md", "SKILL.md", "examples/en.md",
+    docs = ["README.md", "README.en.md", "README.zh-CN.md", "SKILL.md", "examples/en.md",
             "examples/zh-CN.md", "tests/README.md", *PACKAGE[2:]]
     for file in docs:
         path = ROOT / file
@@ -122,10 +122,14 @@ def check_docs():
             require(dest.is_dir() if target.endswith("/") else dest.is_file(), "missing " + link)
             if anchor:
                 require(f'id="{anchor}"' in read(dest), "missing explicit anchor " + link)
-    for suffix in ["", ".zh-CN"]:
-        doc = read("README" + suffix + ".md")
-        asset = f"assets/process{suffix}.svg"
-        require(asset in doc and ET.parse(ROOT / asset).getroot().tag.endswith("}svg"), asset)
+    require(read("README.md") == read("README.zh-CN.md"), "Chinese README copies differ")
+    for filename, suffix, other in [("README.md", ".zh-CN", "README.en.md"),
+                                    ("README.en.md", "", "README.md")]:
+        doc = read(filename)
+        require(f"]({other})" in doc, "language switch missing in " + filename)
+        for stem in ("process", "lenses", "lenses-mobile"):
+            asset = f"assets/{stem}{suffix}.svg"
+            require(asset in doc and ET.parse(ROOT / asset).getroot().tag.endswith("}svg"), asset)
         require(f"openwhat007/{NAME}.git" in doc and f"/{NAME} " in doc, "usage")
         require(f"{NAME}-v{version[1]}.zip" in doc, "version mismatch")
         methods = f"references/methods{suffix}.md"
